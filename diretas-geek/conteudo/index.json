@@ -1,314 +1,314 @@
 {
-  "schemaVersion": 1,
-  "builtAt": "2026-11-27T03:28:58.583Z",
-  "packs": [
-    {
-      "id": "animes.dragon-ball.esferas",
-      "categoryId": "animes",
-      "campaignId": "dragon-ball",
-      "title": "Dragon Ball",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "27369f3f96bcbac5",
-      "path": "packs/animes.dragon-ball.esferas.pack.json"
-    },
-    {
-      "id": "animes.dragon-ball.esferas.gemeas",
-      "categoryId": "animes",
-      "campaignId": "dragon-ball",
-      "title": "Dragon Ball",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "694cc6a7e4bb2a7b",
-      "path": "packs/animes.dragon-ball.esferas.gemeas.pack.json"
-    },
-    {
-      "id": "animes.naruto.konoha",
-      "categoryId": "animes",
-      "campaignId": "naruto",
-      "title": "Naruto",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "12c6c40b9e778c8e",
-      "path": "packs/animes.naruto.konoha.pack.json"
-    },
-    {
-      "id": "animes.naruto.konoha.gemeas",
-      "categoryId": "animes",
-      "campaignId": "naruto",
-      "title": "Naruto",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "e502349eea6d3bc0",
-      "path": "packs/animes.naruto.konoha.gemeas.pack.json"
-    },
-    {
-      "id": "animes.one-piece.grand-line",
-      "categoryId": "animes",
-      "campaignId": "one-piece",
-      "title": "One Piece",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "233905f98c39120d",
-      "path": "packs/animes.one-piece.grand-line.pack.json"
-    },
-    {
-      "id": "animes.one-piece.grand-line.gemeas",
-      "categoryId": "animes",
-      "campaignId": "one-piece",
-      "title": "One Piece",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "0a395f06dee5484e",
-      "path": "packs/animes.one-piece.grand-line.gemeas.pack.json"
-    },
-    {
-      "id": "desafio-diario",
-      "categoryId": "desafio",
-      "campaignId": "desafio-diario",
-      "title": "Desafio diário",
-      "puzzleCount": 63,
-      "byDifficulty": {
-        "1": 18,
-        "2": 18,
-        "3": 18,
-        "4": 9
-      },
-      "contentHash": "a476151fa58c2375",
-      "path": "packs/desafio-diario.pack.json",
-      "startDay": "2026-10-26"
-    },
-    {
-      "id": "filmes.harry-potter.hogwarts",
-      "categoryId": "filmes",
-      "campaignId": "harry-potter",
-      "title": "Harry Potter",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "5cb3be180a53e84f",
-      "path": "packs/filmes.harry-potter.hogwarts.pack.json"
-    },
-    {
-      "id": "filmes.harry-potter.hogwarts.gemeas",
-      "categoryId": "filmes",
-      "campaignId": "harry-potter",
-      "title": "Harry Potter",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "02fb11f3b939d1f3",
-      "path": "packs/filmes.harry-potter.hogwarts.gemeas.pack.json"
-    },
-    {
-      "id": "filmes.star-wars.saga",
-      "categoryId": "filmes",
-      "campaignId": "star-wars",
-      "title": "Star Wars",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "00ca1f7505effa45",
-      "path": "packs/filmes.star-wars.saga.pack.json"
-    },
-    {
-      "id": "filmes.star-wars.saga.gemeas",
-      "categoryId": "filmes",
-      "campaignId": "star-wars",
-      "title": "Star Wars",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "0c507a6e8ce0dcf4",
-      "path": "packs/filmes.star-wars.saga.gemeas.pack.json"
-    },
-    {
-      "id": "jogos.final-fantasy.saga",
-      "categoryId": "jogos",
-      "campaignId": "final-fantasy",
-      "title": "Final Fantasy",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "38d8cfc10cfc7b6f",
-      "path": "packs/jogos.final-fantasy.saga.pack.json"
-    },
-    {
-      "id": "jogos.final-fantasy.saga.gemeas",
-      "categoryId": "jogos",
-      "campaignId": "final-fantasy",
-      "title": "Final Fantasy",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "43fa4aaa6a416594",
-      "path": "packs/jogos.final-fantasy.saga.gemeas.pack.json"
-    },
-    {
-      "id": "jogos.magic.multiverso",
-      "categoryId": "jogos",
-      "campaignId": "magic",
-      "title": "Magic: The Gathering",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "a84db7bee57a1175",
-      "path": "packs/jogos.magic.multiverso.pack.json"
-    },
-    {
-      "id": "jogos.magic.multiverso.gemeas",
-      "categoryId": "jogos",
-      "campaignId": "magic",
-      "title": "Magic: The Gathering",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "7aa39e89f63c955a",
-      "path": "packs/jogos.magic.multiverso.gemeas.pack.json"
-    },
-    {
-      "id": "jogos.pokemon.pokedex-kanto",
-      "categoryId": "jogos",
-      "campaignId": "pokemon",
-      "title": "Pokémon",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "914eebe813cfc65a",
-      "path": "packs/jogos.pokemon.pokedex-kanto.pack.json"
-    },
-    {
-      "id": "jogos.pokemon.pokedex-kanto.gemeas",
-      "categoryId": "jogos",
-      "campaignId": "pokemon",
-      "title": "Pokémon",
-      "puzzleCount": 100,
-      "byDifficulty": {
-        "1": 25,
-        "2": 25,
-        "3": 25,
-        "4": 25
-      },
-      "contentHash": "8cc3e83d39ce86ad",
-      "path": "packs/jogos.pokemon.pokedex-kanto.gemeas.pack.json"
-    }
-  ],
-  "events": [],
-  "poll": {
-    "candidates": [
-      "Cavaleiros do Zodíaco",
-      "O Senhor dos Anéis",
-      "Marvel",
-      "DC Comics",
-      "The Legend of Zelda",
-      "Super Mario",
-      "Minecraft",
-      "Attack on Titan",
-      "Demon Slayer",
-      "Game of Thrones",
-      "Street Fighter",
-      "League of Legends",
-      "Yu-Gi-Oh!",
-      "Digimon",
-      "Sonic",
-      "Resident Evil",
-      "The Witcher"
-    ],
-    "fixos": {
-      "semana": "2026-11-23",
-      "temas": [
-        "O Senhor dos Anéis"
-      ]
-    },
-    "vencedor": {
-      "semana": "2026-11-16",
-      "tema": "Dragon Ball"
-    }
+ "schemaVersion": 1,
+ "builtAt": "2026-11-28T17:52:09.675Z",
+ "packs": [
+  {
+   "id": "animes.dragon-ball.esferas",
+   "categoryId": "animes",
+   "campaignId": "dragon-ball",
+   "title": "Dragon Ball",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "dfb4ed9d071fca45",
+   "path": "packs/animes.dragon-ball.esferas.pack.json"
   },
-  "themes": [
-    {
-      "id": "naruto",
-      "label": "Naruto",
-      "short": "NRT",
-      "packId": "animes.naruto.konoha"
-    },
-    {
-      "id": "harry-potter",
-      "label": "Harry Potter",
-      "short": "HP",
-      "packId": "filmes.harry-potter.hogwarts"
-    },
-    {
-      "id": "dragon-ball",
-      "label": "Dragon Ball",
-      "short": "DB",
-      "packId": "animes.dragon-ball.esferas"
-    }
-  ]
+  {
+   "id": "animes.dragon-ball.esferas.gemeas",
+   "categoryId": "animes",
+   "campaignId": "dragon-ball",
+   "title": "Dragon Ball",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "3aa29ad6087246b4",
+   "path": "packs/animes.dragon-ball.esferas.gemeas.pack.json"
+  },
+  {
+   "id": "animes.naruto.konoha",
+   "categoryId": "animes",
+   "campaignId": "naruto",
+   "title": "Naruto",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "8ab4f1d37794b3b9",
+   "path": "packs/animes.naruto.konoha.pack.json"
+  },
+  {
+   "id": "animes.naruto.konoha.gemeas",
+   "categoryId": "animes",
+   "campaignId": "naruto",
+   "title": "Naruto",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "2dcae9623b48580d",
+   "path": "packs/animes.naruto.konoha.gemeas.pack.json"
+  },
+  {
+   "id": "animes.one-piece.grand-line",
+   "categoryId": "animes",
+   "campaignId": "one-piece",
+   "title": "One Piece",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "cd2016063b4e5799",
+   "path": "packs/animes.one-piece.grand-line.pack.json"
+  },
+  {
+   "id": "animes.one-piece.grand-line.gemeas",
+   "categoryId": "animes",
+   "campaignId": "one-piece",
+   "title": "One Piece",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "e91172e64506a96f",
+   "path": "packs/animes.one-piece.grand-line.gemeas.pack.json"
+  },
+  {
+   "id": "desafio-diario",
+   "categoryId": "desafio",
+   "campaignId": "desafio-diario",
+   "title": "Desafio diário",
+   "puzzleCount": 63,
+   "byDifficulty": {
+    "1": 18,
+    "2": 18,
+    "3": 18,
+    "4": 9
+   },
+   "contentHash": "0981abf0aa773ab3",
+   "path": "packs/desafio-diario.pack.json",
+   "startDay": "2026-10-26"
+  },
+  {
+   "id": "filmes.harry-potter.hogwarts",
+   "categoryId": "filmes",
+   "campaignId": "harry-potter",
+   "title": "Harry Potter",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "d533fa162e102a0d",
+   "path": "packs/filmes.harry-potter.hogwarts.pack.json"
+  },
+  {
+   "id": "filmes.harry-potter.hogwarts.gemeas",
+   "categoryId": "filmes",
+   "campaignId": "harry-potter",
+   "title": "Harry Potter",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "4a0a8eb6d12c8fc5",
+   "path": "packs/filmes.harry-potter.hogwarts.gemeas.pack.json"
+  },
+  {
+   "id": "filmes.star-wars.saga",
+   "categoryId": "filmes",
+   "campaignId": "star-wars",
+   "title": "Star Wars",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "0acbf5182ddac984",
+   "path": "packs/filmes.star-wars.saga.pack.json"
+  },
+  {
+   "id": "filmes.star-wars.saga.gemeas",
+   "categoryId": "filmes",
+   "campaignId": "star-wars",
+   "title": "Star Wars",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "65af2de97f26597d",
+   "path": "packs/filmes.star-wars.saga.gemeas.pack.json"
+  },
+  {
+   "id": "jogos.final-fantasy.saga",
+   "categoryId": "jogos",
+   "campaignId": "final-fantasy",
+   "title": "Final Fantasy",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "9687910395e872e9",
+   "path": "packs/jogos.final-fantasy.saga.pack.json"
+  },
+  {
+   "id": "jogos.final-fantasy.saga.gemeas",
+   "categoryId": "jogos",
+   "campaignId": "final-fantasy",
+   "title": "Final Fantasy",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "cc99f865a43c2b83",
+   "path": "packs/jogos.final-fantasy.saga.gemeas.pack.json"
+  },
+  {
+   "id": "jogos.magic.multiverso",
+   "categoryId": "jogos",
+   "campaignId": "magic",
+   "title": "Magic: The Gathering",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "9049325fd014d853",
+   "path": "packs/jogos.magic.multiverso.pack.json"
+  },
+  {
+   "id": "jogos.magic.multiverso.gemeas",
+   "categoryId": "jogos",
+   "campaignId": "magic",
+   "title": "Magic: The Gathering",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "9ce9c2dd2c287f20",
+   "path": "packs/jogos.magic.multiverso.gemeas.pack.json"
+  },
+  {
+   "id": "jogos.pokemon.pokedex-kanto",
+   "categoryId": "jogos",
+   "campaignId": "pokemon",
+   "title": "Pokémon",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "66ca8a2d66036eea",
+   "path": "packs/jogos.pokemon.pokedex-kanto.pack.json"
+  },
+  {
+   "id": "jogos.pokemon.pokedex-kanto.gemeas",
+   "categoryId": "jogos",
+   "campaignId": "pokemon",
+   "title": "Pokémon",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "24b24d4f12af497b",
+   "path": "packs/jogos.pokemon.pokedex-kanto.gemeas.pack.json"
+  }
+ ],
+ "events": [],
+ "poll": {
+  "candidates": [
+   "Cavaleiros do Zodíaco",
+   "O Senhor dos Anéis",
+   "Marvel",
+   "DC Comics",
+   "The Legend of Zelda",
+   "Super Mario",
+   "Minecraft",
+   "Attack on Titan",
+   "Demon Slayer",
+   "Game of Thrones",
+   "Street Fighter",
+   "League of Legends",
+   "Yu-Gi-Oh!",
+   "Digimon",
+   "Sonic",
+   "Resident Evil",
+   "The Witcher"
+  ],
+  "fixos": {
+   "semana": "2026-11-23",
+   "temas": [
+    "O Senhor dos Anéis"
+   ]
+  },
+  "vencedor": {
+   "semana": "2026-11-16",
+   "tema": "Dragon Ball"
+  }
+ },
+ "themes": [
+  {
+   "id": "naruto",
+   "label": "Naruto",
+   "short": "NRT",
+   "packId": "animes.naruto.konoha"
+  },
+  {
+   "id": "harry-potter",
+   "label": "Harry Potter",
+   "short": "HP",
+   "packId": "filmes.harry-potter.hogwarts"
+  },
+  {
+   "id": "dragon-ball",
+   "label": "Dragon Ball",
+   "short": "DB",
+   "packId": "animes.dragon-ball.esferas"
+  }
+ ]
 }
