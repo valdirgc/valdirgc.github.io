@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T17:52:09.675Z",
+ "builtAt": "2026-12-02T00:01:05.399Z",
  "packs": [
   {
    "id": "animes.dragon-ball.esferas",
@@ -257,6 +257,36 @@
    },
    "contentHash": "24b24d4f12af497b",
    "path": "packs/jogos.pokemon.pokedex-kanto.gemeas.pack.json"
+  },
+  {
+   "id": "jogos.sonic.aneis",
+   "categoryId": "jogos",
+   "campaignId": "sonic",
+   "title": "Sonic",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "7d8ba0bf58804df3",
+   "path": "packs/jogos.sonic.aneis.pack.json"
+  },
+  {
+   "id": "jogos.sonic.aneis.gemeas",
+   "categoryId": "jogos",
+   "campaignId": "sonic",
+   "title": "Sonic",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "ea9d726d8928b3cc",
+   "path": "packs/jogos.sonic.aneis.gemeas.pack.json"
   }
  ],
  "events": [],
@@ -276,19 +306,18 @@
    "League of Legends",
    "Yu-Gi-Oh!",
    "Digimon",
-   "Sonic",
    "Resident Evil",
    "The Witcher"
   ],
   "fixos": {
-   "semana": "2026-11-23",
+   "semana": "2026-11-30",
    "temas": [
-    "O Senhor dos Anéis"
+    "Resident Evil"
    ]
   },
   "vencedor": {
-   "semana": "2026-11-16",
-   "tema": "Dragon Ball"
+   "semana": "2026-11-23",
+   "tema": "Sonic"
   }
  },
  "themes": [
@@ -309,6 +338,12 @@
    "label": "Dragon Ball",
    "short": "DB",
    "packId": "animes.dragon-ball.esferas"
+  },
+  {
+   "id": "sonic",
+   "label": "Sonic",
+   "short": "SNC",
+   "packId": "jogos.sonic.aneis"
   }
  ]
 }
