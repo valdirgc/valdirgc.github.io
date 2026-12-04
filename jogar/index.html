@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jogar Diretas Geek</title>
+<meta name="description" content="Palavras cruzadas diretas com cultura geek. Grátis no Android.">
+<meta property="og:title" content="Diretas Geek: palavras cruzadas geek">
+<meta property="og:description" content="Cruzadas diretas de revista com Pokémon, One Piece, Sonic e mais. Grátis no Android.">
+<meta property="og:image" content="https://valdirgc.github.io/jogar/icone.png">
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; min-height: 100svh; display: flex; align-items: center; justify-content: center; background: #fffdf6; color: #0d1020; font: 1.0625rem/1.5 system-ui, sans-serif; text-align: center; }
+  main { max-width: 24rem; padding: 2rem 1.25rem; }
+  img { width: 112px; height: 112px; border-radius: 24px; box-shadow: 0 4px 16px rgb(13 16 32 / 18%); }
+  h1 { margin: 1rem 0 .25rem; font-size: 1.75rem; line-height: 1.2; }
+  p { margin: .5rem 0; }
+  .botao { display: block; margin: 1.5rem 0 1rem; padding: 1rem 1.25rem; border-radius: 14px; background: #d9116a; color: #fff; font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+  .botao:active { transform: translateY(1px); }
+  .ajuda { font-size: .9375rem; color: #4a4e63; }
+  a { color: #0a56c9; }
+</style>
+</head>
+<body>
+<main>
+<img src="icone.png" alt="Ícone do Diretas Geek">
+<h1>Diretas Geek</h1>
+<p>Palavras cruzadas diretas de revista, com Pokémon, One Piece, Sonic, Harry Potter e mais. Grátis no Android.</p>
+<a class="botao" id="loja" href="https://play.google.com/store/apps/details?id=com.diretasgeek.jogo&hl=pt_BR&utm_source=instagram&utm_campaign=bio">Baixar na Play Store</a>
+<p class="ajuda">Não abriu? <a href="https://play.google.com/store/apps/details?id=com.diretasgeek.jogo&hl=pt_BR&utm_source=instagram&utm_campaign=bio">Abra a página da loja</a> ou procure <strong>Diretas Geek</strong> na Play Store.</p>
+<p class="ajuda">Projeto de fãs, independente e não oficial. <a href="/diretas-geek/privacidade/">Privacidade</a></p>
+</main>
+<script>
+  // No Android, o market:// abre o app da Play Store direto. Se em 1,5 s a pagina ainda estiver
+  // visivel (nada abriu), segue para a pagina web da loja.
+  document.getElementById('loja').addEventListener('click', function (event) {
+    if (!/Android/i.test(navigator.userAgent)) return;
+    event.preventDefault();
+    var web = this.href;
+    var timer = setTimeout(function () { location.href = web; }, 1500);
+    document.addEventListener('visibilitychange', function () { if (document.hidden) clearTimeout(timer); });
+    location.href = "market://details?id=com.diretasgeek.jogo&referrer=utm_source%3Dinstagram%26utm_campaign%3Dbio";
+  });
+</script>
+</body>
+</html>
