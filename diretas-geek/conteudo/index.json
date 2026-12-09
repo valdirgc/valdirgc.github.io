@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T00:01:05.399Z",
+ "builtAt": "2026-12-09T00:01:05.155Z",
  "packs": [
   {
    "id": "animes.dragon-ball.esferas",
@@ -137,6 +137,36 @@
    },
    "contentHash": "4a0a8eb6d12c8fc5",
    "path": "packs/filmes.harry-potter.hogwarts.gemeas.pack.json"
+  },
+  {
+   "id": "filmes.marvel.vingadores",
+   "categoryId": "filmes",
+   "campaignId": "marvel",
+   "title": "Marvel",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "6c9bf00330f76356",
+   "path": "packs/filmes.marvel.vingadores.pack.json"
+  },
+  {
+   "id": "filmes.marvel.vingadores.gemeas",
+   "categoryId": "filmes",
+   "campaignId": "marvel",
+   "title": "Marvel",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "a7b6f82596f4ffca",
+   "path": "packs/filmes.marvel.vingadores.gemeas.pack.json"
   },
   {
    "id": "filmes.star-wars.saga",
@@ -294,7 +324,6 @@
   "candidates": [
    "Cavaleiros do Zodíaco",
    "O Senhor dos Anéis",
-   "Marvel",
    "DC Comics",
    "The Legend of Zelda",
    "Super Mario",
@@ -310,14 +339,14 @@
    "The Witcher"
   ],
   "fixos": {
-   "semana": "2026-11-30",
+   "semana": "2026-12-07",
    "temas": [
-    "Resident Evil"
+    "Minecraft"
    ]
   },
   "vencedor": {
-   "semana": "2026-11-23",
-   "tema": "Sonic"
+   "semana": "2026-11-30",
+   "tema": "Marvel"
   }
  },
  "themes": [
@@ -344,6 +373,12 @@
    "label": "Sonic",
    "short": "SNC",
    "packId": "jogos.sonic.aneis"
+  },
+  {
+   "id": "marvel",
+   "label": "Marvel",
+   "short": "MVL",
+   "packId": "filmes.marvel.vingadores"
   }
  ]
 }
