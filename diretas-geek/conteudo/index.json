@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T00:01:05.155Z",
+ "builtAt": "2026-12-12T16:05:13.783Z",
  "packs": [
   {
    "id": "animes.dragon-ball.esferas",
@@ -104,7 +104,7 @@
     "3": 18,
     "4": 9
    },
-   "contentHash": "0981abf0aa773ab3",
+   "contentHash": "06a3c01f443794be",
    "path": "packs/desafio-diario.pack.json",
    "startDay": "2026-10-26"
   },
