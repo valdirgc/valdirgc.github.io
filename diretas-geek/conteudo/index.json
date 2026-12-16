@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T16:05:13.783Z",
+ "builtAt": "2026-12-16T00:01:04.713Z",
  "packs": [
   {
    "id": "animes.dragon-ball.esferas",
@@ -317,6 +317,36 @@
    },
    "contentHash": "ea9d726d8928b3cc",
    "path": "packs/jogos.sonic.aneis.gemeas.pack.json"
+  },
+  {
+   "id": "jogos.the-witcher.continente",
+   "categoryId": "jogos",
+   "campaignId": "the-witcher",
+   "title": "The Witcher",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "e98f4d192b2b89cb",
+   "path": "packs/jogos.the-witcher.continente.pack.json"
+  },
+  {
+   "id": "jogos.the-witcher.continente.gemeas",
+   "categoryId": "jogos",
+   "campaignId": "the-witcher",
+   "title": "The Witcher",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "c7281c432c9990ae",
+   "path": "packs/jogos.the-witcher.continente.gemeas.pack.json"
   }
  ],
  "events": [],
@@ -335,18 +365,17 @@
    "League of Legends",
    "Yu-Gi-Oh!",
    "Digimon",
-   "Resident Evil",
-   "The Witcher"
+   "Resident Evil"
   ],
   "fixos": {
-   "semana": "2026-12-07",
+   "semana": "2026-12-14",
    "temas": [
-    "Minecraft"
+    "League of Legends"
    ]
   },
   "vencedor": {
-   "semana": "2026-11-30",
-   "tema": "Marvel"
+   "semana": "2026-12-07",
+   "tema": "The Witcher"
   }
  },
  "themes": [
@@ -379,6 +408,12 @@
    "label": "Marvel",
    "short": "MVL",
    "packId": "filmes.marvel.vingadores"
+  },
+  {
+   "id": "the-witcher",
+   "label": "The Witcher",
+   "short": "TW",
+   "packId": "jogos.the-witcher.continente"
   }
  ]
 }
