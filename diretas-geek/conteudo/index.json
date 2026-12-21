@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T00:01:04.713Z",
+ "builtAt": "2026-12-21T12:18:26.747Z",
  "packs": [
   {
    "id": "animes.dragon-ball.esferas",
@@ -368,14 +368,14 @@
    "Resident Evil"
   ],
   "fixos": {
-   "semana": "2026-12-14",
+   "semana": "2026-12-21",
    "temas": [
-    "League of Legends"
+    "Cavaleiros do Zodíaco"
    ]
   },
   "vencedor": {
-   "semana": "2026-12-07",
-   "tema": "The Witcher"
+   "semana": "2026-12-14",
+   "tema": "DuckTales"
   }
  },
  "themes": [
