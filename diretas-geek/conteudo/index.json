@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T12:18:26.747Z",
+ "builtAt": "2026-12-23T00:01:33.281Z",
  "packs": [
   {
    "id": "animes.dragon-ball.esferas",
@@ -104,9 +104,39 @@
     "3": 18,
     "4": 9
    },
-   "contentHash": "06a3c01f443794be",
+   "contentHash": "e0db00cf927ea610",
    "path": "packs/desafio-diario.pack.json",
    "startDay": "2026-10-26"
+  },
+  {
+   "id": "filmes.ducktales.patopolis",
+   "categoryId": "filmes",
+   "campaignId": "ducktales",
+   "title": "DuckTales",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "abd6c20f598995ac",
+   "path": "packs/filmes.ducktales.patopolis.pack.json"
+  },
+  {
+   "id": "filmes.ducktales.patopolis.gemeas",
+   "categoryId": "filmes",
+   "campaignId": "ducktales",
+   "title": "DuckTales",
+   "puzzleCount": 100,
+   "byDifficulty": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+   },
+   "contentHash": "fcf8f6d423a0c0d3",
+   "path": "packs/filmes.ducktales.patopolis.gemeas.pack.json"
   },
   {
    "id": "filmes.harry-potter.hogwarts",
@@ -414,6 +444,21 @@
    "label": "The Witcher",
    "short": "TW",
    "packId": "jogos.the-witcher.continente"
+  },
+  {
+   "id": "ducktales",
+   "label": "DuckTales",
+   "short": "DT",
+   "packId": "filmes.ducktales.patopolis"
   }
- ]
+ ],
+ "artes": {
+  "naruto": "f2fc9fb31dfc",
+  "harry-potter": "867386ad6d14",
+  "dragon-ball": "970205b4f682",
+  "sonic": "05d732582e42",
+  "marvel": "1f8861f20ab8",
+  "the-witcher": "1a9c20e2c6bd",
+  "ducktales": "fc66e687dbfe"
+ }
 }
