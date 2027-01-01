@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T00:01:08.632Z",
+ "builtAt": "2027-01-01T14:47:09.521Z",
  "packs": [
   {
    "id": "animes.dragon-ball.esferas",
@@ -390,7 +390,7 @@
     "3": 25,
     "4": 25
    },
-   "contentHash": "bb2eacb6b03396bb",
+   "contentHash": "eb3d247a120ebe84",
    "path": "packs/jogos.zelda.hyrule.pack.json"
   },
   {
@@ -405,7 +405,7 @@
     "3": 25,
     "4": 25
    },
-   "contentHash": "a4e7b762bcb14b3c",
+   "contentHash": "c01cb886af2de24d",
    "path": "packs/jogos.zelda.hyrule.gemeas.pack.json"
   }
  ],
